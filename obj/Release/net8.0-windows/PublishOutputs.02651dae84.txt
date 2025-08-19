@@ -1,0 +1,13 @@
+C:\Users\sruth\Desktop\DBMS_FINAL\Cinzel-Regular.otf
+C:\Users\sruth\Desktop\DBMS_FINAL\DBS_Project.exe
+C:\Users\sruth\Desktop\DBMS_FINAL\DBS_Project.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\DBS_Project.deps.json
+C:\Users\sruth\Desktop\DBMS_FINAL\DBS_Project.runtimeconfig.json
+C:\Users\sruth\Desktop\DBMS_FINAL\DBS_Project.pdb
+C:\Users\sruth\Desktop\DBMS_FINAL\Oracle.ManagedDataAccess.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\System.DirectoryServices.Protocols.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\System.Security.Cryptography.Pkcs.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Users\sruth\Desktop\DBMS_FINAL\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
